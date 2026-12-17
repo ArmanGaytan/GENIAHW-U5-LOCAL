@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "locked": {
+    "network": "deny_python_sockets_and_dns",
+    "inference": "local_only",
+    "tools": ["analyze_error", "analyze_stability", "explain_concept", "generate_exercise"],
+    "unknown_requests": "deny",
+    "audit": "required",
+    "pilot_data": "synthetic_only"
+  },
+  "adjustable_by_teacher_at_runtime": {
+    "K_a_b": "Enteros positivos, validados por control_tools",
+    "seed": "Entero; valor predeterminado de la interfaz: 2026"
+  },
+  "limitations": ["El guardia solo cubre eventos auditables de sockets y DNS de Python; no es un firewall ni un sandbox.", "La politica de datos sinteticos depende del operador.", "Usar run_local.py como punto de entrada protegido."]
+}

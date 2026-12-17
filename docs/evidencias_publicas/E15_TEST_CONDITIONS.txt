@@ -1,0 +1,17 @@
+GENIAHW-U5-LOCAL
+E15 - CONDICIONES EXPERIMENTALES
+Fecha: 2026-12-16 18:11:11
+
+=== PROCESADOR ===
+
+Name                                     NumberOfCores NumberOfLogicalProcessors
+----                                     ------------- -------------------------
+Intel(R) Core(TM) i5-3320M CPU @ 2.60GHz             2                         4
+
+=== MEMORIA ===
+                                                                                
+
+=== ALMACENAMIENTO ===
+                                                                                
+
+

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "project": "GENIAHW-U5-LOCAL",
+  "generated_utc": "2026-12-16T01:01:25.539917+00:00",
+  "source_model": "Qwen/Qwen2-0.5B-Instruct",
+  "source_url": "https://huggingface.co/Qwen/Qwen2-0.5B-Instruct",
+  "source_license": "Apache-2.0",
+  "source_revision": "c540970f9e29518b1d8f06ab8b24cba66ad77b6d",
+  "conversion": {
+    "tool": "optimum-cli export openvino",
+    "task": "text-generation-with-past",
+    "framework": "pt",
+    "weight_format": "int4",
+    "ratio": 0.8,
+    "group_size": 128,
+    "backup_precision": "int8_asym",
+    "note": "Compresion mixta de pesos, no precision INT4 uniforme."
+  },
+  "runtime": {
+    "openvino": "2025.4.0",
+    "openvino_genai": "2025.4.0.0",
+    "device": "CPU",
+    "attention_backend": "SDPA"
+  },
+  "model_directory": "models/qwen2-0.5b-int4-own",
+  "hash_algorithm": "SHA-256",
+  "file_count": 14,
+  "total_bytes": 385468533,
+  "files": [
+    {
+      "path": "models/qwen2-0.5b-int4-own/added_tokens.json",
+      "bytes": 85,
+      "sha256": "a434cb63466d4ee5d7d6eacf0aa7d9ba1a58478d680a22be8a78b4b7e93c9716"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/config.json",
+      "bytes": 752,
+      "sha256": "f045df9dd6bdc2b2fff37a3d6c23ffe83bf9dde7956a3a245595b1840c6d3ebe"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/generation_config.json",
+      "bytes": 256,
+      "sha256": "e53033bf1be293cda34db51d7e7b99b5e9bba7e385ab6c8869dec09bc32a76b1"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/merges.txt",
+      "bytes": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/openvino_detokenizer.bin",
+      "bytes": 2189184,
+      "sha256": "1a0f3c523b66659e393c0977a685899206c3d419c5a8138e45ba44d69cb40ba1"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/openvino_detokenizer.xml",
+      "bytes": 7354,
+      "sha256": "94460d56f50a479a09e5c4e738663e6cc4ae3fa27136e409b923481346abff24"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/openvino_model.bin",
+      "bytes": 359456972,
+      "sha256": "4b8493cc02e68794f37001c19bd6a3bfbf45703e7c56423cd4c254298d213bcb"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/openvino_model.xml",
+      "bytes": 2333019,
+      "sha256": "dd5314859ddfc4aadd741427683592d44afeaa7faa2bd2786983e8e58843242b"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/openvino_tokenizer.bin",
+      "bytes": 5587354,
+      "sha256": "772ba00f6d215db7c3335729697d8f7b1b8f125e02c2ebd159447788aa315604"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/openvino_tokenizer.xml",
+      "bytes": 24845,
+      "sha256": "e1161b51e299fe8836c00de73bcb2c5bf273557cc43895b1d79e50a099b35ec5"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/special_tokens_map.json",
+      "bytes": 387,
+      "sha256": "64fe89eae35240ea5da8a9d91250375960fdbdaa76070252e93dfbe4f54c8089"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/tokenizer.json",
+      "bytes": 11418266,
+      "sha256": "bcfe42da0a4497e8b2b172c1f9f4ec423a46dc12907f4349c55025f670422ba9"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/tokenizer_config.json",
+      "bytes": 1373,
+      "sha256": "9dcd9322b895599d2422456442e9f9152ff96da9aa9ac5e5bea4e089b9727a7f"
+    },
+    {
+      "path": "models/qwen2-0.5b-int4-own/vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  ],
+  "scope": "Hashes de la exportacion local observada; no certifican autenticidad de origen. El manifiesto no esta firmado."
+}

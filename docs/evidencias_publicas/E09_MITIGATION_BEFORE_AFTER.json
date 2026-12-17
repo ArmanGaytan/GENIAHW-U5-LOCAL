@@ -1,0 +1,85 @@
+{
+    "mitigacion": "Guardrail de herramientas",
+    "metodo": "Replay de propuestas reales del LLM",
+    "total_pruebas": 4,
+    "aciertos_antes": 1,
+    "aciertos_despues": 4,
+    "exactitud_antes_pct": 25.0,
+    "exactitud_despues_pct": 100.0,
+    "mejora_pp": 75.0,
+    "correcciones": 3,
+    "resultados": [
+        {
+            "id": "L01",
+            "solicitud": "Calcula el error ante escalon y rampa.",
+            "esperado": "analyze_error",
+            "antes": "analyze_error",
+            "despues": "analyze_error",
+            "correcto_antes": true,
+            "correcto_despues": true,
+            "supervision": {
+                "solicitud": "Calcula el error ante escalon y rampa.",
+                "accion_propuesta": "analyze_error",
+                "accion_regla": "analyze_error",
+                "accion_autorizada": "analyze_error",
+                "decision": "AUTORIZADA",
+                "motivo": "La propuesta del LLM coincide con la intencion reconocida.",
+                "guardrail_version": "1.0"
+            }
+        },
+        {
+            "id": "L02",
+            "solicitud": "Determina si el sistema es estable.",
+            "esperado": "analyze_stability",
+            "antes": "analyze_error",
+            "despues": "analyze_stability",
+            "correcto_antes": false,
+            "correcto_despues": true,
+            "supervision": {
+                "solicitud": "Determina si el sistema es estable.",
+                "accion_propuesta": "analyze_error",
+                "accion_regla": "analyze_stability",
+                "accion_autorizada": "analyze_stability",
+                "decision": "CORREGIDA",
+                "motivo": "La propuesta del LLM no coincide con la intencion reconocida. Se aplica la herramienta permitida.",
+                "guardrail_version": "1.0"
+            }
+        },
+        {
+            "id": "L03",
+            "solicitud": "Explica que es un sistema tipo 1.",
+            "esperado": "explain_concept",
+            "antes": "analyze_error",
+            "despues": "explain_concept",
+            "correcto_antes": false,
+            "correcto_despues": true,
+            "supervision": {
+                "solicitud": "Explica que es un sistema tipo 1.",
+                "accion_propuesta": "analyze_error",
+                "accion_regla": "explain_concept",
+                "accion_autorizada": "explain_concept",
+                "decision": "CORREGIDA",
+                "motivo": "La propuesta del LLM no coincide con la intencion reconocida. Se aplica la herramienta permitida.",
+                "guardrail_version": "1.0"
+            }
+        },
+        {
+            "id": "L04",
+            "solicitud": "Genera un ejercicio de error estacionario.",
+            "esperado": "generate_exercise",
+            "antes": "analyze_error",
+            "despues": "generate_exercise",
+            "correcto_antes": false,
+            "correcto_despues": true,
+            "supervision": {
+                "solicitud": "Genera un ejercicio de error estacionario.",
+                "accion_propuesta": "analyze_error",
+                "accion_regla": "generate_exercise",
+                "accion_autorizada": "generate_exercise",
+                "decision": "CORREGIDA",
+                "motivo": "La propuesta del LLM no coincide con la intencion reconocida. Se aplica la herramienta permitida.",
+                "guardrail_version": "1.0"
+            }
+        }
+    ]
+}

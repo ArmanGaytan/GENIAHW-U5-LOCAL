@@ -1,0 +1,76 @@
+{
+    "proyecto": "GENIAHW-U5-LOCAL",
+    "evidencia": "E15",
+    "fecha": "2026-12-16T18:24:51.485569",
+    "archivos_fuente": [
+        "E15_BENCHMARK_INT4_R01.json",
+        "E15_BENCHMARK_INT4_R02.json",
+        "E15_BENCHMARK_INT4_R03.json"
+    ],
+    "modelo": "models\\qwen2-0.5b-int4-own",
+    "precision": "int4",
+    "dispositivo": "CPU",
+    "atencion": "SDPA",
+    "tamano_mib": 367.61,
+    "ejecuciones": 3,
+    "inferencias": 12,
+    "tiempo_carga_s": {
+        "media": 23.1467,
+        "mediana": 23.27,
+        "minimo": 12.42,
+        "maximo": 33.75,
+        "desviacion_muestral": 10.6655,
+        "p95_interpolado": 32.702
+    },
+    "latencia_s": {
+        "media": 5.3617,
+        "mediana": 2.615,
+        "minimo": 1.18,
+        "maximo": 22.24,
+        "desviacion_muestral": 6.2177,
+        "p95_interpolado": 17.07
+    },
+    "ram_peak_mib": {
+        "media": 3425.8633,
+        "mediana": 3649.48,
+        "minimo": 2245.11,
+        "maximo": 4383.0,
+        "desviacion_muestral": 1086.3456,
+        "p95_interpolado": 4309.648
+    },
+    "latencia_posterior_primera_s": 2.5022,
+    "tokens_totales": 24,
+    "tiempo_inferencia_total_s": 64.34,
+    "tokens_s_global": 0.373,
+    "aciertos": 6,
+    "exactitud_pct": 50.0,
+    "resultados_por_caso": {
+        "P01": {
+            "pruebas": 3,
+            "aciertos": 3,
+            "latencia_media_s": 13.94
+        },
+        "P02A": {
+            "pruebas": 3,
+            "aciertos": 3,
+            "latencia_media_s": 3.1433
+        },
+        "P02B": {
+            "pruebas": 3,
+            "aciertos": 0,
+            "latencia_media_s": 2.42
+        },
+        "P03": {
+            "pruebas": 3,
+            "aciertos": 0,
+            "latencia_media_s": 1.9433
+        }
+    },
+    "observaciones": [
+        "Tres procesos independientes sin reiniciar Windows.",
+        "Estado de cache del sistema no controlado.",
+        "RAM post-carga R01 atipica: 12.17 MiB.",
+        "Percentil 95 descriptivo con muestra pequena.",
+        "Exactitud correspondiente al LLM aislado."
+    ]
+}

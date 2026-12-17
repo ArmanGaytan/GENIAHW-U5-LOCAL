@@ -1,0 +1,30 @@
+# Entornos, modelos y artefactos locales
+.venv*/
+venv/
+models/
+logs/
+outputs/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.cache/
+*.egg-info/
+# Secretos y datos privados
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
+secrets*.json
+# Evidencia bruta: publicar copias revisadas en docs/evidencias_publicas/
+/docs/evidencias/
+# Editor y SO
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

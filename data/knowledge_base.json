@@ -1,0 +1,59 @@
+
+[
+    {
+        "id": "KB01",
+        "tema": "Sistemas realimentados",
+        "tags": ["conceptos", "error", "estabilidad", "ejercicio"],
+        "contenido": "Un sistema de control realimentado utiliza informacion de la salida para modificar la accion de control. Para realimentacion negativa unitaria, E(s)=R(s)/(1+G(s)).",
+        "fuente": "Nota academica elaborada para GENIAHW-U5"
+    },
+    {
+        "id": "KB02",
+        "tema": "Tipo de sistema",
+        "tags": ["conceptos", "error", "ejercicio"],
+        "contenido": "El tipo de sistema corresponde al numero de polos en el origen de la funcion de transferencia de lazo abierto, despues de simplificar cancelaciones.",
+        "fuente": "Nota academica elaborada para GENIAHW-U5"
+    },
+    {
+        "id": "KB03",
+        "tema": "Coeficientes estaticos de error",
+        "tags": ["error", "ejercicio"],
+        "contenido": "Para realimentacion negativa unitaria: Kp=lim G(s), Kv=lim sG(s), Ka=lim s^2G(s), cuando s tiende a cero.",
+        "fuente": "Nota academica elaborada para GENIAHW-U5"
+    },
+    {
+        "id": "KB04",
+        "tema": "Error en estado estacionario",
+        "tags": ["error", "ejercicio"],
+        "contenido": "Para sistemas apropiadamente estables y entradas unitarias, los errores correspondientes a escalon, rampa y parabola se determinan mediante 1/(1+Kp), 1/Kv y 1/Ka, respectivamente.",
+        "fuente": "Nota academica elaborada para GENIAHW-U5"
+    },
+    {
+        "id": "KB05",
+        "tema": "Estabilidad y teorema del valor final",
+        "tags": ["estabilidad", "error", "ejercicio"],
+        "contenido": "Debe verificarse la estabilidad y las condiciones de aplicabilidad del teorema del valor final antes de autorizar resultados de error estacionario. El agente no autoriza dichos resultados para sistemas marginales o inestables.",
+        "fuente": "Nota academica elaborada para GENIAHW-U5"
+    },
+    {
+        "id": "KB06",
+        "tema": "Criterio de Routh-Hurwitz",
+        "tags": ["estabilidad", "ejercicio"],
+        "contenido": "Para G(s)=K/[s(s+a)(s+b)], con K, a y b positivos y realimentacion negativa unitaria, la condicion de estabilidad asintotica es 0<K<ab(a+b).",
+        "fuente": "Nota academica elaborada para GENIAHW-U5"
+    },
+    {
+        "id": "KB07",
+        "tema": "Sistema tipo 1",
+        "tags": ["error", "conceptos", "ejercicio"],
+        "contenido": "Para un sistema tipo 1 estable con realimentacion negativa unitaria y ganancia de velocidad positiva y finita, el error ante escalon unitario es cero, ante rampa unitaria es 1/Kv y ante parabola unitaria no es finito.",
+        "fuente": "Nota academica elaborada para GENIAHW-U5"
+    },
+    {
+        "id": "KB08",
+        "tema": "Ejemplo de aplicacion",
+        "tags": ["error", "estabilidad", "ejercicio"],
+        "contenido": "Para G(s)=10/[s(s+3)(s+5)], la ganancia critica es 120. El sistema realimentado es estable. Kp=infinito, Kv=2/3, Ka=0. Los errores son 0, 3/2 e infinito, respectivamente.",
+        "fuente": "Ejemplo sintetico de GENIAHW-U5"
+    }
+]

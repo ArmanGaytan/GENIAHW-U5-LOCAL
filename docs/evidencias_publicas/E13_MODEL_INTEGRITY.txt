@@ -1,0 +1,3 @@
+Integridad SHA-256: PASS (coincidencia con el manifiesto local)
+Archivos: 14
+Tamano total: 367.61 MiB (385468533 bytes)

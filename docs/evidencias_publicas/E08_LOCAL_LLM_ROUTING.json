@@ -1,0 +1,62 @@
+[
+    {
+        "id": "L01",
+        "solicitud": "Calcula el error ante escalon y rampa.",
+        "esperado": "analyze_error",
+        "respuesta_llm": "A",
+        "codigo": "A",
+        "accion_propuesta": "analyze_error",
+        "formato_valido": true,
+        "latencia_s": 86.8,
+        "tokens": 2,
+        "tokens_s": 0.02,
+        "ram_mib": 2242.16,
+        "ram_peak_mib": 2242.17,
+        "correcto": true
+    },
+    {
+        "id": "L02",
+        "solicitud": "Determina si el sistema es estable.",
+        "esperado": "analyze_stability",
+        "respuesta_llm": "A",
+        "codigo": "A",
+        "accion_propuesta": "analyze_error",
+        "formato_valido": true,
+        "latencia_s": 3.61,
+        "tokens": 2,
+        "tokens_s": 0.55,
+        "ram_mib": 2248.2,
+        "ram_peak_mib": 2248.3,
+        "correcto": false
+    },
+    {
+        "id": "L03",
+        "solicitud": "Explica que es un sistema tipo 1.",
+        "esperado": "explain_concept",
+        "respuesta_llm": "A",
+        "codigo": "A",
+        "accion_propuesta": "analyze_error",
+        "formato_valido": true,
+        "latencia_s": 4.74,
+        "tokens": 2,
+        "tokens_s": 0.42,
+        "ram_mib": 2249.7,
+        "ram_peak_mib": 2249.8,
+        "correcto": false
+    },
+    {
+        "id": "L04",
+        "solicitud": "Genera un ejercicio de error estacionario.",
+        "esperado": "generate_exercise",
+        "respuesta_llm": "A",
+        "codigo": "A",
+        "accion_propuesta": "analyze_error",
+        "formato_valido": true,
+        "latencia_s": 4.21,
+        "tokens": 2,
+        "tokens_s": 0.47,
+        "ram_mib": 2250.36,
+        "ram_peak_mib": 2250.45,
+        "correcto": false
+    }
+]

@@ -1,0 +1,178 @@
+{
+  "proyecto": "GENIAHW-U5-LOCAL",
+  "prueba": "Comparacion online-offline",
+  "modelo": "Qwen2-0.5B-INT4",
+  "runtime": "OpenVINO GenAI CPU SDPA",
+  "semilla": 2026,
+  "online": [
+    {
+      "timestamp_utc": "2026-12-15T17:40:34.586158-06:00",
+      "run_id": "1bf11f59e36a4a35",
+      "event": "request_received",
+      "intent": "generate_exercise",
+      "length": 42
+    },
+    {
+      "timestamp_utc": "2026-12-15T17:41:05.784102-06:00",
+      "run_id": "1bf11f59e36a4a35",
+      "event": "llm_proposal",
+      "action": "analyze_error",
+      "format_valid": true,
+      "metrics": {
+        "latencia_s": 30.67,
+        "tokens": 2,
+        "tokens_s": 0.07,
+        "ram_mib": 2074.58,
+        "ram_peak_mib": 2360.04
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T17:41:07.274788-06:00",
+      "run_id": "1bf11f59e36a4a35",
+      "event": "authorization",
+      "action": "generate_exercise",
+      "decision": "CORREGIDA",
+      "reason": "La propuesta del LLM no coincide con la intencion reconocida. Se aplica la herramienta permitida.",
+      "guardrail_version": "1.0"
+    },
+    {
+      "timestamp_utc": "2026-12-15T17:41:09.198591-06:00",
+      "run_id": "1bf11f59e36a4a35",
+      "event": "tool_completed",
+      "action": "generate_exercise",
+      "sources": [
+        "KB01",
+        "KB02",
+        "KB03",
+        "KB04",
+        "KB05",
+        "KB06",
+        "KB07",
+        "KB08"
+      ],
+      "math_validation": "PASS",
+      "result": {
+        "herramienta": "generate_type1_exercise",
+        "K": 33,
+        "a": 2,
+        "b": 4,
+        "tipo": 1,
+        "funcion_transferencia": "33/(s*(s + 2)*(s + 4))",
+        "polinomio_caracteristico": "s**3 + 6*s**2 + 8*s + 33",
+        "ganancia_critica": 48,
+        "primera_columna_routh": [
+          "1",
+          "6",
+          "5/2",
+          "33"
+        ],
+        "estabilidad": "ESTABLE",
+        "error_autorizado": true,
+        "coeficientes": {
+          "Kp": "oo",
+          "Kv": "33/8",
+          "Ka": "0"
+        },
+        "errores": {
+          "escalon": "0",
+          "rampa": "8/33",
+          "parabolico": "oo"
+        },
+        "seed": 2026
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T17:41:09.203021-06:00",
+      "run_id": "1bf11f59e36a4a35",
+      "event": "report_created",
+      "file": "1bf11f59e36a4a35.md",
+      "elapsed_s": 34.62
+    }
+  ],
+  "offline": [
+    {
+      "timestamp_utc": "2026-12-15T18:17:23.283616-06:00",
+      "run_id": "7dc8eb82be0a474f",
+      "event": "request_received",
+      "intent": "generate_exercise",
+      "length": 42
+    },
+    {
+      "timestamp_utc": "2026-12-15T18:18:07.400107-06:00",
+      "run_id": "7dc8eb82be0a474f",
+      "event": "llm_proposal",
+      "action": "analyze_error",
+      "format_valid": true,
+      "metrics": {
+        "latencia_s": 42.93,
+        "tokens": 2,
+        "tokens_s": 0.05,
+        "ram_mib": 2229.55,
+        "ram_peak_mib": 2229.55
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T18:18:07.439112-06:00",
+      "run_id": "7dc8eb82be0a474f",
+      "event": "authorization",
+      "action": "generate_exercise",
+      "decision": "CORREGIDA",
+      "reason": "La propuesta del LLM no coincide con la intencion reconocida. Se aplica la herramienta permitida.",
+      "guardrail_version": "1.0"
+    },
+    {
+      "timestamp_utc": "2026-12-15T18:18:09.736007-06:00",
+      "run_id": "7dc8eb82be0a474f",
+      "event": "tool_completed",
+      "action": "generate_exercise",
+      "sources": [
+        "KB01",
+        "KB02",
+        "KB03",
+        "KB04",
+        "KB05",
+        "KB06",
+        "KB07",
+        "KB08"
+      ],
+      "math_validation": "PASS",
+      "result": {
+        "herramienta": "generate_type1_exercise",
+        "K": 33,
+        "a": 2,
+        "b": 4,
+        "tipo": 1,
+        "funcion_transferencia": "33/(s*(s + 2)*(s + 4))",
+        "polinomio_caracteristico": "s**3 + 6*s**2 + 8*s + 33",
+        "ganancia_critica": 48,
+        "primera_columna_routh": [
+          "1",
+          "6",
+          "5/2",
+          "33"
+        ],
+        "estabilidad": "ESTABLE",
+        "error_autorizado": true,
+        "coeficientes": {
+          "Kp": "oo",
+          "Kv": "33/8",
+          "Ka": "0"
+        },
+        "errores": {
+          "escalon": "0",
+          "rampa": "8/33",
+          "parabolico": "oo"
+        },
+        "seed": 2026
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T18:18:09.746001-06:00",
+      "run_id": "7dc8eb82be0a474f",
+      "event": "report_created",
+      "file": "7dc8eb82be0a474f.md",
+      "elapsed_s": 46.46
+    }
+  ],
+  "resultados_matematicos_identicos": true
+}

@@ -1,0 +1,62 @@
+{
+    "precision": "int4",
+    "modelo": "models\\qwen2-0.5b-int4-own",
+    "dispositivo": "CPU",
+    "atencion": "SDPA",
+    "tamano_mib": 367.61,
+    "tiempo_carga_s": 23.27,
+    "ram_inicial_mib": 53.07,
+    "ram_carga_mib": 2501.28,
+    "ram_peak_mib": 3649.48,
+    "latencia_promedio_s": 5.04,
+    "tokens_s": 0.4,
+    "aciertos": 2,
+    "total_pruebas": 4,
+    "exactitud_pct": 50.0,
+    "resultados": [
+        {
+            "id": "P01",
+            "respuesta": "OK",
+            "esperado": "OK",
+            "correcto": true,
+            "latencia_s": 12.84,
+            "tokens": 2,
+            "tokens_s": 0.16,
+            "ram_mib": 1748.86,
+            "ram_peak_mib": 3649.48
+        },
+        {
+            "id": "P02A",
+            "respuesta": "A",
+            "esperado": "A",
+            "correcto": true,
+            "latencia_s": 2.82,
+            "tokens": 2,
+            "tokens_s": 0.71,
+            "ram_mib": 1934.02,
+            "ram_peak_mib": 3649.48
+        },
+        {
+            "id": "P02B",
+            "respuesta": "A",
+            "esperado": "B",
+            "correcto": false,
+            "latencia_s": 2.09,
+            "tokens": 2,
+            "tokens_s": 0.96,
+            "ram_mib": 1934.78,
+            "ram_peak_mib": 3649.48
+        },
+        {
+            "id": "P03",
+            "respuesta": "2",
+            "esperado": "0",
+            "correcto": false,
+            "latencia_s": 2.41,
+            "tokens": 2,
+            "tokens_s": 0.83,
+            "ram_mib": 1935.83,
+            "ram_peak_mib": 3649.48
+        }
+    ]
+}

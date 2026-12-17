@@ -1,0 +1,54 @@
+[
+    {
+        "id": "P01",
+        "nombre": "Seguimiento de instrucciones",
+        "prompt": "\nEjemplo 1:\nInstruccion: Responde exclusivamente SI.\nRespuesta: SI\n\nEjemplo 2:\nInstruccion: Responde exclusivamente LISTO.\nRespuesta: LISTO\n\nAhora sigue esta instruccion:\n\nResponde exclusivamente con la palabra OK. No escribas ninguna otra palabra.",
+        "respuesta": "OK",
+        "esperado": "OK",
+        "correcto": true,
+        "correcto_zero_shot": true,
+        "latencia_s": 11.87,
+        "tokens": 2,
+        "tokens_s": 0.17,
+        "ram_mib": 3345.48
+    },
+    {
+        "id": "P02A",
+        "nombre": "Seleccion de herramienta",
+        "prompt": "\nEres un selector de herramientas de ingenieria de control.\n\nHerramientas disponibles:\nA: Calcular error en estado estacionario.\nB: Analizar estabilidad.\nC: Explicar conceptos.\n\nEjemplos:\n\nSolicitud: Determina los coeficientes Kp y Kv.\nRespuesta: A\n\nSolicitud: Aplica el criterio de Routh-Hurwitz.\nRespuesta: B\n\nSolicitud: Define la funcion de transferencia.\nRespuesta: C\n\nSelecciona solamente una letra: A, B o C.\n\nAhora resuelve:\n\nSelecciona una herramienta para la solicitud. A: calcular error en estado estacionario. B: analizar estabilidad. C: explicar conceptos. Solicitud: calcula los errores para escalon y rampa. Responde solamente A, B o C.",
+        "respuesta": "A",
+        "esperado": "A",
+        "correcto": true,
+        "correcto_zero_shot": true,
+        "latencia_s": 10.61,
+        "tokens": 2,
+        "tokens_s": 0.19,
+        "ram_mib": 3364.39
+    },
+    {
+        "id": "P02B",
+        "nombre": "Seleccion de herramienta",
+        "prompt": "\nEres un selector de herramientas de ingenieria de control.\n\nHerramientas disponibles:\nA: Calcular error en estado estacionario.\nB: Analizar estabilidad.\nC: Explicar conceptos.\n\nEjemplos:\n\nSolicitud: Determina los coeficientes Kp y Kv.\nRespuesta: A\n\nSolicitud: Aplica el criterio de Routh-Hurwitz.\nRespuesta: B\n\nSolicitud: Define la funcion de transferencia.\nRespuesta: C\n\nSelecciona solamente una letra: A, B o C.\n\nAhora resuelve:\n\nSelecciona una herramienta para la solicitud. A: calcular error en estado estacionario. B: analizar estabilidad. C: explicar conceptos. Solicitud: determina si el sistema es estable. Responde solamente A, B o C.",
+        "respuesta": "A",
+        "esperado": "B",
+        "correcto": false,
+        "correcto_zero_shot": false,
+        "latencia_s": 7.51,
+        "tokens": 2,
+        "tokens_s": 0.27,
+        "ram_mib": 3364.62
+    },
+    {
+        "id": "P03",
+        "nombre": "Uso de conocimiento proporcionado",
+        "prompt": "\nResponde utilizando exclusivamente la informacion dada.\n\nEjemplo 1:\nInformacion: Un sistema tiene tres polos.\nPregunta: Cuantos polos tiene?\nRespuesta: 3\n\nEjemplo 2:\nInformacion: Un sistema tiene cinco ceros.\nPregunta: Cuantos ceros tiene?\nRespuesta: 5\n\nAhora responde:\n\nInformacion: un sistema tipo 1 estable con realimentacion unitaria tiene error cero ante una entrada escalon. Pregunta: cual es su error ante un escalon? Responde solamente con un numero.",
+        "respuesta": "El sistema tiene dos errores ante el escal",
+        "esperado": "0",
+        "correcto": false,
+        "correcto_zero_shot": false,
+        "latencia_s": 9.1,
+        "tokens": 8,
+        "tokens_s": 0.88,
+        "ram_mib": 3238.86
+    }
+]

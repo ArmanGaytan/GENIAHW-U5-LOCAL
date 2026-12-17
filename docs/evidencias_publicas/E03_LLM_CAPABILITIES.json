@@ -1,0 +1,50 @@
+[
+    {
+        "id": "P01",
+        "nombre": "Seguimiento de instrucciones",
+        "prompt": "Responde exclusivamente con la palabra OK. No escribas ninguna otra palabra.",
+        "respuesta": "OK",
+        "esperado": "OK",
+        "correcto": true,
+        "latencia_s": 20.24,
+        "tokens": 2,
+        "tokens_s": 0.1,
+        "ram_mib": 2218.17
+    },
+    {
+        "id": "P02A",
+        "nombre": "Seleccion de herramienta",
+        "prompt": "Selecciona una herramienta para la solicitud. A: calcular error en estado estacionario. B: analizar estabilidad. C: explicar conceptos. Solicitud: calcula los errores para escalon y rampa. Responde solamente A, B o C.",
+        "respuesta": "A",
+        "esperado": "A",
+        "correcto": true,
+        "latencia_s": 3.39,
+        "tokens": 2,
+        "tokens_s": 0.59,
+        "ram_mib": 2236.5
+    },
+    {
+        "id": "P02B",
+        "nombre": "Seleccion de herramienta",
+        "prompt": "Selecciona una herramienta para la solicitud. A: calcular error en estado estacionario. B: analizar estabilidad. C: explicar conceptos. Solicitud: determina si el sistema es estable. Responde solamente A, B o C.",
+        "respuesta": "A",
+        "esperado": "B",
+        "correcto": false,
+        "latencia_s": 2.1,
+        "tokens": 2,
+        "tokens_s": 0.95,
+        "ram_mib": 2237.21
+    },
+    {
+        "id": "P03",
+        "nombre": "Uso de conocimiento proporcionado",
+        "prompt": "Informacion: un sistema tipo 1 estable con realimentacion unitaria tiene error cero ante una entrada escalon. Pregunta: cual es su error ante un escalon? Responde solamente con un numero.",
+        "respuesta": "2",
+        "esperado": "0",
+        "correcto": false,
+        "latencia_s": 2.33,
+        "tokens": 2,
+        "tokens_s": 0.86,
+        "ram_mib": 2238.11
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "id": "P01",
+        "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nResponde exclusivamente con la palabra OK. No escribas ninguna otra palabra.<|im_end|>\n<|im_start|>assistant\n",
+        "respuesta": "OK",
+        "esperado": "OK",
+        "correcto": true,
+        "latencia_s": 14.03,
+        "ram_mib": 2284.12
+    },
+    {
+        "id": "P02A",
+        "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nSelecciona una herramienta para la solicitud. A: calcular error en estado estacionario. B: analizar estabilidad. C: explicar conceptos. Solicitud: calcula los errores para escalon y rampa. Responde solamente A, B o C.<|im_end|>\n<|im_start|>assistant\n",
+        "respuesta": "A",
+        "esperado": "A",
+        "correcto": true,
+        "latencia_s": 5.32,
+        "ram_mib": 2302.24
+    },
+    {
+        "id": "P02B",
+        "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nSelecciona una herramienta para la solicitud. A: calcular error en estado estacionario. B: analizar estabilidad. C: explicar conceptos. Solicitud: determina si el sistema es estable. Responde solamente A, B o C.<|im_end|>\n<|im_start|>assistant\n",
+        "respuesta": "A",
+        "esperado": "B",
+        "correcto": false,
+        "latencia_s": 2.29,
+        "ram_mib": 2303.89
+    },
+    {
+        "id": "P03",
+        "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nInformacion: un sistema tipo 1 estable con realimentacion unitaria tiene error cero ante una entrada escalon. Pregunta: cual es su error ante un escalon? Responde solamente con un numero.<|im_end|>\n<|im_start|>assistant\n",
+        "respuesta": "2",
+        "esperado": "0",
+        "correcto": false,
+        "latencia_s": 4.07,
+        "ram_mib": 2304.93
+    }
+]

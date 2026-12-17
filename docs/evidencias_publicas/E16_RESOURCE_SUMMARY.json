@@ -1,0 +1,62 @@
+{
+    "proyecto": "GENIAHW-U5-LOCAL",
+    "evidencia": "E16",
+    "fecha": "2026-12-16T18:35:00.555828",
+    "entrada_oficial": "run_local.py",
+    "solicitudes_programadas": 10,
+    "solicitudes_registradas": 10,
+    "completadas": 10,
+    "bloqueadas": 0,
+    "estados": [
+        "COMPLETADA",
+        "COMPLETADA",
+        "COMPLETADA",
+        "COMPLETADA",
+        "COMPLETADA",
+        "COMPLETADA",
+        "COMPLETADA",
+        "COMPLETADA",
+        "COMPLETADA",
+        "COMPLETADA"
+    ],
+    "ids": [
+        "16f13061d7ef4ebc",
+        "f22d1d29dd2c443c",
+        "e66c75b3ae234c6c",
+        "22574ad07a57478f",
+        "1fe0e47e87414a50",
+        "157d9028ac69432a",
+        "3ad53880d64d4506",
+        "bddbc2c94ef8496c",
+        "0286f74cb5fd49aa",
+        "41cce213fec24ef4"
+    ],
+    "codigo_salida": 0,
+    "timeout": false,
+    "duracion_s": 76.208,
+    "muestras": 73,
+    "procesadores_logicos": 4,
+    "cpu_promedio_pct_normalizado": 23.313,
+    "cpu_maximo_pct_muestreado": 47.429,
+    "ram_media_mib": 1017.308,
+    "ram_peak_mib": 2963.309,
+    "ram_disponible_minima_mib": 25.488,
+    "procesos_hijos_maximo": 1,
+    "almacenamiento": {
+        "modelo_mib": 367.61,
+        "entorno_virtual_mib": 349.59,
+        "disco_libre_inicial_mib": 16123.2,
+        "disco_libre_final_mib": 16121.55
+    },
+    "observaciones": [
+        "Muestreo aproximado de un segundo.",
+        "CPU normalizada respecto a todos los nucleos logicos.",
+        "CPU y RAM agregadas del arbol de procesos observado.",
+        "El pico de CPU es un maximo muestreado.",
+        "RAM pico: maximo muestreado de RSS agregado.",
+        "RSS agregado puede contar memoria compartida.",
+        "Procesos muy breves pueden no ser observados.",
+        "No se mide potencia ni energia electrica.",
+        "La correccion matematica requiere revisar las salidas."
+    ]
+}
